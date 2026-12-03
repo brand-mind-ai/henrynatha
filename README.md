@@ -6,12 +6,21 @@ One-page website for Henrynatha Guesthouse, a family-run guesthouse with four pr
 
 ```
 index.html     the whole site (styles and script inline)
-img/           photos (-800/-900 small, -1600 large, -2400 for full-width photos)
-               pattern-light.svg and pattern-dark.svg: the rotating Jepun leaf pattern
+img/           photos (-800/-900 small, -1600 large, -2400 for the hero)
 brand/         logo SVGs, brand/png (high-res PNGs), favicon, brand/index.html (logo, colours, fonts)
 _headers       Cloudflare Pages security and cache headers
 robots.txt
 ```
+
+## Artwork and motion
+
+1. The Jepun rosette (leaves and flowers) is inline SVG in `index.html`, placed on the line between the hero and Welcome.
+2. The falling Jepun flowers are built by the script near the end of `index.html`. They only run in Welcome and Reviews (`<div class="rain" data-n="7">`; `data-n` is the number of flowers), pause when off screen and stay still for visitors who turn on reduced motion.
+
+## Photo credits
+
+1. All photos of the house, rooms and fields: Henrynatha Guesthouse.
+2. Night sky (`img/night-sky-*.jpg`): photo by Javardh on Unsplash, free under the Unsplash License: https://unsplash.com/photos/a-night-sky-with-palm-trees-and-the-milky-LL9kZyoDsKU
 
 ## Page order
 
